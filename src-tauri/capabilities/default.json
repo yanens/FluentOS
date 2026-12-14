@@ -1,0 +1,13 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Capabilities for the app-drawer, context-overlay and mini-player WebView2 windows.",
+  "windows": [
+    "app-drawer",
+    "context-overlay",
+    "mini-player"
+  ],
+  "permissions": [
+    "core:default"
+  ]
+}

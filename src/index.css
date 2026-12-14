@@ -1,0 +1,9 @@
+@import "tailwindcss";
+html, body, #root { height: 100%; margin: 0; overflow: hidden; }
+body { font-family: "Segoe UI Variable", "Segoe UI", system-ui, sans-serif; }
+/* Both v2 windows are transparent WebView2 surfaces exactly the size of their
+   panel; a native acrylic HWND sits beneath each. */
+html.drawer, html.drawer body, html.drawer #root,
+html.overlay, html.overlay body, html.overlay #root,
+html.player, html.player body, html.player #root { background: transparent; overflow: hidden; }
+html.drawer body, html.overlay body, html.player body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }

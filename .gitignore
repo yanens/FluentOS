@@ -1,0 +1,59 @@
+
+# ==== Repository hygiene (added 2026-12-14) ====
+# Secrets & machine-local config
+.env
+.env.*
+!.env.example
+!.env.*.example
+local.properties
+*.keystore
+*.jks
+*.pem
+*.p12
+*.pfx
+*.key
+secrets/
+credentials*.json
+google-services.json
+samconfig.toml
+.claude/
+# Dependencies & build output
+node_modules/
+target/
+build/
+.gradle/
+.gradle-user-home/
+.android-user-home/
+.kotlin/
+.cxx/
+.externalNativeBuild/
+captures/
+.venv/
+venv/
+dist/
+out/
+.vs/
+# Packages, binaries & archives
+*.apk
+*.aab
+*.exe
+*.msi
+*.zip
+*.7z
+# IDE
+.idea/
+.vscode/
+.run/
+*.iml
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+# Misc
+.backup/
+logs/
+*.log
+.DS_Store
+Thumbs.db
